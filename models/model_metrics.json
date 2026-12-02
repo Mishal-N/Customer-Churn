@@ -1,0 +1,137 @@
+{
+  "Linear Regression": {
+    "model_name": "Linear Regression",
+    "accuracy": 0.745,
+    "precision": 0.7628205128205128,
+    "recall": 0.8947368421052632,
+    "f1": 0.8235294117647058,
+    "roc_auc": 0.7921669846257434,
+    "classification_report": {
+      "0": {
+        "precision": 0.6818181818181818,
+        "recall": 0.44776119402985076,
+        "f1-score": 0.5405405405405406,
+        "support": 67.0
+      },
+      "1": {
+        "precision": 0.7628205128205128,
+        "recall": 0.8947368421052632,
+        "f1-score": 0.8235294117647058,
+        "support": 133.0
+      },
+      "accuracy": 0.745,
+      "macro avg": {
+        "precision": 0.7223193473193472,
+        "recall": 0.671249018067557,
+        "f1-score": 0.6820349761526232,
+        "support": 200.0
+      },
+      "weighted avg": {
+        "precision": 0.7356847319347319,
+        "recall": 0.745,
+        "f1-score": 0.7287281399046105,
+        "support": 200.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        30,
+        37
+      ],
+      [
+        14,
+        119
+      ]
+    ]
+  },
+  "Decision Tree": {
+    "model_name": "Decision Tree",
+    "accuracy": 0.56,
+    "precision": 0.7142857142857143,
+    "recall": 0.5639097744360902,
+    "f1": 0.6302521008403361,
+    "roc_auc": 0.61519470317585,
+    "classification_report": {
+      "0": {
+        "precision": 0.3894736842105263,
+        "recall": 0.5522388059701493,
+        "f1-score": 0.4567901234567901,
+        "support": 67.0
+      },
+      "1": {
+        "precision": 0.7142857142857143,
+        "recall": 0.5639097744360902,
+        "f1-score": 0.6302521008403361,
+        "support": 133.0
+      },
+      "accuracy": 0.56,
+      "macro avg": {
+        "precision": 0.5518796992481203,
+        "recall": 0.5580742902031197,
+        "f1-score": 0.5435211121485631,
+        "support": 200.0
+      },
+      "weighted avg": {
+        "precision": 0.6054736842105263,
+        "recall": 0.56,
+        "f1-score": 0.5721423384168483,
+        "support": 200.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        37,
+        30
+      ],
+      [
+        58,
+        75
+      ]
+    ]
+  },
+  "Random Forest": {
+    "model_name": "Random Forest",
+    "accuracy": 0.35,
+    "precision": 0.8,
+    "recall": 0.03007518796992481,
+    "f1": 0.057971014492753624,
+    "roc_auc": 0.6342722477836382,
+    "classification_report": {
+      "0": {
+        "precision": 0.3384615384615385,
+        "recall": 0.9850746268656716,
+        "f1-score": 0.5038167938931297,
+        "support": 67.0
+      },
+      "1": {
+        "precision": 0.8,
+        "recall": 0.03007518796992481,
+        "f1-score": 0.057971014492753624,
+        "support": 133.0
+      },
+      "accuracy": 0.35,
+      "macro avg": {
+        "precision": 0.5692307692307692,
+        "recall": 0.5075749074177982,
+        "f1-score": 0.2808939041929417,
+        "support": 200.0
+      },
+      "weighted avg": {
+        "precision": 0.6453846153846154,
+        "recall": 0.35,
+        "f1-score": 0.20732935059187962,
+        "support": 200.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        66,
+        1
+      ],
+      [
+        129,
+        4
+      ]
+    ]
+  }
+}
