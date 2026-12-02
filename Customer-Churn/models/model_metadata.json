@@ -1,0 +1,55 @@
+{
+  "feature_names": [
+    "num__tenure",
+    "num__MonthlyCharges",
+    "num__TotalCharges",
+    "cat__gender_Male",
+    "cat__SeniorCitizen_1",
+    "cat__Partner_Yes",
+    "cat__Dependents_Yes",
+    "cat__PhoneService_Yes",
+    "cat__MultipleLines_No phone service",
+    "cat__MultipleLines_Yes",
+    "cat__InternetService_Fiber optic",
+    "cat__InternetService_No",
+    "cat__OnlineSecurity_No internet service",
+    "cat__OnlineSecurity_Yes",
+    "cat__OnlineBackup_No internet service",
+    "cat__OnlineBackup_Yes",
+    "cat__DeviceProtection_No internet service",
+    "cat__DeviceProtection_Yes",
+    "cat__TechSupport_No internet service",
+    "cat__TechSupport_Yes",
+    "cat__StreamingTV_No internet service",
+    "cat__StreamingTV_Yes",
+    "cat__StreamingMovies_No internet service",
+    "cat__StreamingMovies_Yes",
+    "cat__Contract_One year",
+    "cat__Contract_Two year",
+    "cat__PaperlessBilling_Yes",
+    "cat__PaymentMethod_Credit card (automatic)",
+    "cat__PaymentMethod_Electronic check",
+    "cat__PaymentMethod_Mailed check"
+  ],
+  "numerical_features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "tune": true,
+  "lr_cv_r2_mean": 0.21335058280820451,
+  "dt_cv_f1_mean": 0.759176536267533,
+  "rf_cv_f1_mean": 0.8234126341812946,
+  "dt_best_params": {
+    "classifier__criterion": "entropy",
+    "classifier__max_depth": 7,
+    "classifier__min_samples_leaf": 1,
+    "classifier__min_samples_split": 5
+  },
+  "rf_best_params": {
+    "classifier__max_depth": 10,
+    "classifier__min_samples_leaf": 1,
+    "classifier__min_samples_split": 2,
+    "classifier__n_estimators": 200
+  }
+}

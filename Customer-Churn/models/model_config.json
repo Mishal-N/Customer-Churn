@@ -1,0 +1,18 @@
+{
+  "best_model": "Random Forest",
+  "optimized_threshold": 0.4,
+  "cv_f1_mean": 0.8096999981060344,
+  "cv_f1_std": 0.011266312372862939,
+  "optimized_val_f1": 0.8217821782178217,
+  "test_f1": 0.8215488215488216,
+  "imbalance_strategy": "SMOTE-Tomek",
+  "trained_models": [
+    "Logistic Regression",
+    "Random Forest",
+    "Gradient Boosting",
+    "Decision Tree",
+    "Support Vector Machine",
+    "Extra Trees",
+    "LightGBM"
+  ]
+}
